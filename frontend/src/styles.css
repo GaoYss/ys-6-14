@@ -284,8 +284,99 @@ td small {
   padding: 0;
 }
 
+.field-error {
+  color: #a23b2d;
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.items-section {
+  display: grid;
+  gap: 12px;
+  padding: 12px;
+  background: #f8faf6;
+  border: 1px solid #e3e8dd;
+  border-radius: 8px;
+}
+
+.items-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.items-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #3a4a40;
+}
+
 .icon-button.labeled {
-  background: #ffffff;
+  padding: 6px 10px;
+  min-height: 30px;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.item-card {
+  background: #fff;
+  border: 1px solid #dce2d7;
+  border-radius: 8px;
+  padding: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.item-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #edf0ea;
+  color: #4a5a50;
+  font-size: 14px;
+}
+
+.item-subtotal {
+  text-align: right;
+  padding-top: 6px;
+  border-top: 1px dashed #dce2d7;
+  font-size: 13px;
+  color: #526159;
+  font-weight: 600;
+}
+
+.total-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  background: #2d6a4f10;
+  border: 1px solid #2d6a4f30;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.total-section span {
+  font-weight: 700;
+  color: #3a4a40;
+}
+
+.total-amount {
+  font-size: 22px;
+  color: #2d6a4f;
+  font-weight: 800;
+}
+
+.notice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  padding: 10px 12px;
 }
 
 .form {
